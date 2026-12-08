@@ -68,3 +68,9 @@ Worker (MSW) у браузері: вона реєструє Service Worker — �
 - `npm run preview`: сервер для збірки з `dist/`
 
 Команди `npm run typecheck` і `npm run test:types` ви додасте в Завданні 2.
+
+## CI
+
+Кожен push у `main` і кожен pull request, що змінює `lab-17/`, проходять
+перевірки з `.github/workflows/lab-17.yml`. Production-деплой на Vercel
+відбувається лише після них і лише з `main`.
